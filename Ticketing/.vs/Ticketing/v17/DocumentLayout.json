@@ -1,0 +1,40 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\practise_git_test\\ParctiseTest\\Ticketing\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7EA18598-CAB2-48D7-AEFE-1B25B3376F48}|Ticketing\\Ticketing.csproj|c:\\practise_git_test\\parctisetest\\ticketing\\ticketing\\ticketsform.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}",
+      "RelativeMoniker": "D:0:0:{7EA18598-CAB2-48D7-AEFE-1B25B3376F48}|Ticketing\\Ticketing.csproj|solutionrelative:ticketing\\ticketsform.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "TicketsForm.resx",
+              "DocumentMoniker": "C:\\practise_git_test\\ParctiseTest\\Ticketing\\Ticketing\\TicketsForm.resx",
+              "RelativeDocumentMoniker": "Ticketing\\TicketsForm.resx",
+              "ToolTip": "C:\\practise_git_test\\ParctiseTest\\Ticketing\\Ticketing\\TicketsForm.resx",
+              "RelativeToolTip": "Ticketing\\TicketsForm.resx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2025-09-05T03:56:10.638Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
