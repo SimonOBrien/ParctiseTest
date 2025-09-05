@@ -3,6 +3,18 @@
   "WorkspaceRootPath": "C:\\practise_git_test\\ParctiseTest\\Ticketing\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{7EA18598-CAB2-48D7-AEFE-1B25B3376F48}|Ticketing\\Ticketing.csproj|c:\\practise_git_test\\parctisetest\\ticketing\\ticketing\\ticketprice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7EA18598-CAB2-48D7-AEFE-1B25B3376F48}|Ticketing\\Ticketing.csproj|solutionrelative:ticketing\\ticketprice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7EA18598-CAB2-48D7-AEFE-1B25B3376F48}|Ticketing\\Ticketing.csproj|c:\\practise_git_test\\parctisetest\\ticketing\\ticketing\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7EA18598-CAB2-48D7-AEFE-1B25B3376F48}|Ticketing\\Ticketing.csproj|solutionrelative:ticketing\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7EA18598-CAB2-48D7-AEFE-1B25B3376F48}|Ticketing\\Ticketing.csproj|c:\\practise_git_test\\parctisetest\\ticketing\\ticketing\\ticketsform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7EA18598-CAB2-48D7-AEFE-1B25B3376F48}|Ticketing\\Ticketing.csproj|solutionrelative:ticketing\\ticketsform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{7EA18598-CAB2-48D7-AEFE-1B25B3376F48}|Ticketing\\Ticketing.csproj|c:\\practise_git_test\\parctisetest\\ticketing\\ticketing\\ticketsform.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}",
       "RelativeMoniker": "D:0:0:{7EA18598-CAB2-48D7-AEFE-1B25B3376F48}|Ticketing\\Ticketing.csproj|solutionrelative:ticketing\\ticketsform.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}"
     }
@@ -14,7 +26,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 1,
+          "SelectedChildIndex": 3,
           "Children": [
             {
               "$type": "Bookmark",
@@ -22,7 +34,46 @@
             },
             {
               "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\practise_git_test\\ParctiseTest\\Ticketing\\Ticketing\\Program.cs",
+              "RelativeDocumentMoniker": "Ticketing\\Program.cs",
+              "ToolTip": "C:\\practise_git_test\\ParctiseTest\\Ticketing\\Ticketing\\Program.cs",
+              "RelativeToolTip": "Ticketing\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwA4AAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-05T04:15:23.01Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "TicketsForm.Designer.cs",
+              "DocumentMoniker": "C:\\practise_git_test\\ParctiseTest\\Ticketing\\Ticketing\\TicketsForm.Designer.cs",
+              "RelativeDocumentMoniker": "Ticketing\\TicketsForm.Designer.cs",
+              "ToolTip": "C:\\practise_git_test\\ParctiseTest\\Ticketing\\Ticketing\\TicketsForm.Designer.cs",
+              "RelativeToolTip": "Ticketing\\TicketsForm.Designer.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-05T04:15:19.636Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
               "DocumentIndex": 0,
+              "Title": "TicketPrice.cs",
+              "DocumentMoniker": "C:\\practise_git_test\\ParctiseTest\\Ticketing\\Ticketing\\TicketPrice.cs",
+              "RelativeDocumentMoniker": "Ticketing\\TicketPrice.cs",
+              "ToolTip": "C:\\practise_git_test\\ParctiseTest\\Ticketing\\Ticketing\\TicketPrice.cs",
+              "RelativeToolTip": "Ticketing\\TicketPrice.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAxwBsAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-05T04:14:41.476Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
               "Title": "TicketsForm.resx",
               "DocumentMoniker": "C:\\practise_git_test\\ParctiseTest\\Ticketing\\Ticketing\\TicketsForm.resx",
               "RelativeDocumentMoniker": "Ticketing\\TicketsForm.resx",
